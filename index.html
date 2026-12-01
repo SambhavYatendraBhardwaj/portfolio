@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sambhav Yatendra Bhardwaj | GenAI & Python Backend Engineer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Instrument Serif"', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            obsidian: '#080808',
+            surface: '#111111',
+            borderdim: '#222222',
+            amberaccent: '#f97316',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #080808;
+      color: #f4f4f5;
+    }
+    .grid-bg {
+      background-size: 40px 40px;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    }
+    .card-glow:hover {
+      border-color: rgba(249, 115, 22, 0.5);
+      box-shadow: 0 0 40px -15px rgba(249, 115, 22, 0.25);
+    }
+    .tab-active {
+      border-color: #f97316;
+      background: rgba(249, 115, 22, 0.08);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-orange-500/30 selection:text-orange-200 grid-bg">
+
+  <!-- Top Navigation -->
+  <header class="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-[#080808]/80 border-b border-white/5">
+    <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <a href="#" class="font-mono text-xs tracking-widest uppercase text-zinc-300 hover:text-white transition">
+        SAMBHAV<span class="text-orange-500">.AI</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8 font-mono text-xs tracking-wider uppercase text-zinc-400">
+        <a href="#work" class="hover:text-white transition">01 / Systems</a>
+        <a href="#architecture" class="hover:text-white transition">02 / Architecture</a>
+        <a href="#stack" class="hover:text-white transition">03 / Stack</a>
+        <a href="#contact" class="hover:text-white transition">04 / Contact</a>
+      </nav>
+      <a href="#contact" class="font-mono text-xs px-3.5 py-1.5 rounded border border-orange-500/40 text-orange-400 hover:bg-orange-500 hover:text-black transition">
+        HIRE / CONNECT ↗
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="min-h-screen pt-32 pb-20 px-6 flex flex-col justify-between max-w-6xl mx-auto">
+    <div class="flex items-center justify-between font-mono text-[11px] tracking-[0.2em] uppercase text-zinc-500">
+      <span>01 / THE ENGINEER BEHIND THE SYSTEMS</span>
+      <span class="hidden sm:inline text-emerald-400/90">● OPEN TO GENAI & PYTHON BACKEND ROLES</span>
+    </div>
+
+    <div class="grid lg:grid-cols-12 gap-12 items-center my-auto py-16">
+      <!-- Left: Interactive Architecture Stack Visual -->
+      <div class="lg:col-span-5 order-2 lg:order-1">
+        <div class="p-6 rounded-2xl bg-[#111111] border border-white/10 relative overflow-hidden">
+          <div class="flex items-center justify-between mb-6">
+            <span class="font-mono text-[10px] tracking-[0.2em] uppercase text-zinc-500">PRODUCTION PIPELINE</span>
+            <div class="flex gap-1.5">
+              <span class="w-2.5 h-2.5 rounded-full bg-zinc-700"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-zinc-700"></span>
+              <span class="w-2.5 h-2.5 rounded-full bg-orange-500"></span>
+            </div>
+          </div>
+
+          <div class="space-y-3 font-mono text-xs">
+            <div class="p-3 rounded-lg bg-black/60 border border-white/5 flex items-center justify-between">
+              <span class="text-zinc-400">01. API & Validation</span>
+              <span class="text-orange-400">FastAPI + Pydantic v2</span>
+            </div>
+            <div class="flex justify-center text-zinc-600 text-xs">↓</div>
+            <div class="p-3 rounded-lg bg-black/60 border border-white/5 flex items-center justify-between">
+              <span class="text-zinc-400">02. Agent Routing</span>
+              <span class="text-sky-400">LangGraph State Machine</span>
+            </div>
+            <div class="flex justify-center text-zinc-600 text-xs">↓</div>
+            <div class="p-3 rounded-lg bg-black/60 border border-white/5 flex items-center justify-between">
+              <span class="text-zinc-400">03. Hybrid Retrieval</span>
+              <span class="text-emerald-400">ChromaDB + BM25 + Rerank</span>
+            </div>
+            <div class="flex justify-center text-zinc-600 text-xs">↓</div>
+            <div class="p-3 rounded-lg bg-black/60 border border-white/5 flex items-center justify-between">
+              <span class="text-zinc-400">04. Deployment</span>
+              <span class="text-purple-400">Docker + Render</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Editorial Headline -->
+      <div class="lg:col-span-7 order-1 lg:order-2 space-y-6">
+        <p class="font-mono text-xs tracking-widest uppercase text-orange-400">
+          Sambhav Yatendra Bhardwaj — Noida / Delhi-NCR
+        </p>
+        <h1 class="font-serif text-5xl sm:text-7xl leading-[1.02] tracking-tight text-white">
+          LLMs are the engine.<br />
+          <span class="italic text-zinc-300">Deterministic systems</span> are the product.
+        </h1>
+        <p class="text-zinc-400 text-base sm:text-lg max-w-xl leading-relaxed font-light">
+          I build production-grade <span class="text-zinc-200 font-normal">Generative AI agents, Hybrid RAG pipelines, and async Python backends</span>. Focused on strict schema validation, low-latency retrieval, and containerized deployments over fragile chat wrappers.
+        </p>
+        <div class="pt-4 flex flex-wrap items-center gap-4">
+          <a href="#work" class="px-5 py-3 rounded-lg bg-white text-black font-mono text-xs font-medium tracking-wider uppercase hover:bg-orange-500 hover:text-black transition">
+            Inspect Systems ↓
+          </a>
+          <a href="https://vendor-sql-agent-1.onrender.com" target="_blank" rel="noopener" class="px-5 py-3 rounded-lg bg-[#111111] border border-white/15 text-zinc-200 font-mono text-xs tracking-wider uppercase hover:border-orange-500/60 transition">
+            Live SQL Agent Demo ↗
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex items-center justify-between border-t border-white/10 pt-6 font-mono text-[11px] tracking-widest uppercase text-zinc-500">
+      <span>B.TECH ECE · AKGEC '26</span>
+      <span>PYTHON · LANGGRAPH · FASTAPI · DOCKER</span>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="work" class="py-24 px-6 max-w-6xl mx-auto border-t border-white/10">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+      <div>
+        <span class="font-mono text-xs tracking-[0.2em] uppercase text-orange-400 block mb-3">02 / SELECTED SYSTEMS</span>
+        <h2 class="font-serif text-4xl sm:text-6xl text-white">This is the work.</h2>
+      </div>
+      <p class="text-zinc-400 text-sm max-w-md font-light">
+        Select any system below to inspect its architectural boundaries, benchmarked metrics, and deployment stack.
+      </p>
+    </div>
+
+    <!-- Interactive Project Selector -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-8" id="project-tabs">
+      <button onclick="selectProject(0)" id="tab-0" class="tab-active text-left p-4 rounded-xl bg-[#111111] border border-white/10 transition cursor-pointer">
+        <div class="font-mono text-[10px] text-orange-400 mb-1">01 / LIVE ON RENDER</div>
+        <div class="font-medium text-sm text-white">Vendor Text-to-SQL Agent</div>
+      </button>
+      <button onclick="selectProject(1)" id="tab-1" class="text-left p-4 rounded-xl bg-[#111111] border border-white/10 hover:border-white/25 transition cursor-pointer">
+        <div class="font-mono text-[10px] text-zinc-500 mb-1">02 / HYBRID RETRIEVAL</div>
+        <div class="font-medium text-sm text-white">Enterprise Hybrid RAG</div>
+      </button>
+      <button onclick="selectProject(2)" id="tab-2" class="text-left p-4 rounded-xl bg-[#111111] border border-white/10 hover:border-white/25 transition cursor-pointer">
+        <div class="font-mono text-[10px] text-zinc-500 mb-1">03 / STRUCTURED EXTRACTION</div>
+        <div class="font-medium text-sm text-white">Contract Risk Audit</div>
+      </button>
+      <button onclick="selectProject(3)" id="tab-3" class="text-left p-4 rounded-xl bg-[#111111] border border-white/10 hover:border-white/25 transition cursor-pointer">
+        <div class="font-mono text-[10px] text-zinc-500 mb-1">04 / GRAPH SECURITY</div>
+        <div class="font-medium text-sm text-white">CyberPath Analyzer</div>
+      </button>
+    </div>
+
+    <!-- Active Project Diagnostic Card -->
+    <div id="project-display" class="rounded-2xl bg-[#111111] border border-white/15 p-6 sm:p-10 card-glow transition-all duration-300">
+      <!-- Content injected by JS -->
+    </div>
+  </section>
+
+  <!-- How I Work / Engineering Principles -->
+  <section id="architecture" class="py-24 px-6 max-w-6xl mx-auto border-t border-white/10">
+    <div class="grid lg:grid-cols-12 gap-12">
+      <div class="lg:col-span-5 space-y-6">
+        <span class="font-mono text-xs tracking-[0.2em] uppercase text-orange-400 block">03 / ENGINEERING STANDARDS</span>
+        <h2 class="font-serif text-4xl sm:text-5xl text-white leading-tight">
+          How I work.<br />
+          <span class="italic text-zinc-400">From prompt to production.</span>
+        </h2>
+        <p class="text-zinc-400 text-sm leading-relaxed font-light">
+          Building reliable AI systems requires treating LLMs as untrusted reasoning components wrapped inside strict software engineering guardrails.
+        </p>
+        <div class="pt-4 space-y-2 font-mono text-xs text-zinc-500">
+          <div>01 / Ground retrieval before generation</div>
+          <div>02 / Enforce Pydantic schemas at every boundary</div>
+          <div>03 / Cap agent loops & isolate execution</div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-7 space-y-4">
+        <!-- Discipline 1 -->
+        <div class="p-6 rounded-2xl bg-[#111111] border border-white/10">
+          <div class="font-mono text-[11px] text-orange-400 uppercase tracking-widest mb-2">01 / DISCIPLINE</div>
+          <h3 class="text-xl font-medium text-white mb-2">Agentic Orchestration & Guardrails</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed mb-4">
+            Designing stateful, multi-step AI agents using LangGraph with deterministic routing caps, read-only SQL query validation, and custom tool sandboxing to eliminate infinite loops and destructive mutations.
+          </p>
+          <div class="font-mono text-xs text-zinc-300">
+            <span class="text-zinc-500">Core stack:</span> LangGraph · Tool Calling · Read-Only SQL AST Checks · Gemini & Groq APIs
+          </div>
+        </div>
+
+        <!-- Discipline 2 -->
+        <div class="p-6 rounded-2xl bg-[#111111] border border-white/10">
+          <div class="font-mono text-[11px] text-orange-400 uppercase tracking-widest mb-2">02 / DISCIPLINE</div>
+          <h3 class="text-xl font-medium text-white mb-2">Production Hybrid Retrieval & Reranking</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed mb-4">
+            Combining dense vector embeddings (ChromaDB) with lexical BM25 keyword search and cross-encoder reranking (ms-marco-MiniLM-L-6-v2) alongside memory-aware query reformulation to cut noise and prompt token overhead.
+          </p>
+          <div class="font-mono text-xs text-zinc-300">
+            <span class="text-zinc-500">Core stack:</span> ChromaDB · FAISS · BM25 · Cross-Encoders · Conversational Memory
+          </div>
+        </div>
+
+        <!-- Discipline 3 -->
+        <div class="p-6 rounded-2xl bg-[#111111] border border-white/10">
+          <div class="font-mono text-[11px] text-orange-400 uppercase tracking-widest mb-2">03 / DISCIPLINE</div>
+          <h3 class="text-xl font-medium text-white mb-2">Async Python Backend & Containerized Delivery</h3>
+          <p class="text-zinc-400 text-sm leading-relaxed mb-4">
+            Exposing AI workflows through typed, asynchronous FastAPI endpoints governed by strict Pydantic v2 models, packaged into reproducible Docker containers, and deployed live on cloud infrastructure.
+          </p>
+          <div class="font-mono text-xs text-zinc-300">
+            <span class="text-zinc-500">Core stack:</span> Python 3.11 · FastAPI · AsyncIO · Pydantic v2 · Docker · Render
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack Grid -->
+  <section id="stack" class="py-24 px-6 max-w-6xl mx-auto border-t border-white/10">
+    <div class="mb-12">
+      <span class="font-mono text-xs tracking-[0.2em] uppercase text-orange-400 block mb-3">04 / TECHNICAL ARSENAL</span>
+      <h2 class="font-serif text-4xl text-white">Core Stack.</h2>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="p-5 rounded-xl bg-[#111111] border border-white/10">
+        <div class="font-mono text-xs text-orange-400 uppercase mb-3">GenAI & Agents</div>
+        <ul class="space-y-2 text-sm text-zinc-300 font-mono">
+          <li>LangGraph / LangChain</li>
+          <li>Hybrid RAG & Reranking</li>
+          <li>Tool / Function Calling</li>
+          <li>Gemini & Groq APIs</li>
+        </ul>
+      </div>
+      <div class="p-5 rounded-xl bg-[#111111] border border-white/10">
+        <div class="font-mono text-xs text-orange-400 uppercase mb-3">Python Backend</div>
+        <ul class="space-y-2 text-sm text-zinc-300 font-mono">
+          <li>FastAPI & AsyncIO</li>
+          <li>Pydantic v2 Validation</li>
+          <li>REST API Design</li>
+          <li>Streamlit UI</li>
+        </ul>
+      </div>
+      <div class="p-5 rounded-xl bg-[#111111] border border-white/10">
+        <div class="font-mono text-xs text-orange-400 uppercase mb-3">Databases & Search</div>
+        <ul class="space-y-2 text-sm text-zinc-300 font-mono">
+          <li>ChromaDB & FAISS</li>
+          <li>BM25 Lexical Search</li>
+          <li>SQLite & MySQL</li>
+          <li>CognoDB (GraphDB)</li>
+        </ul>
+      </div>
+      <div class="p-5 rounded-xl bg-[#111111] border border-white/10">
+        <div class="font-mono text-xs text-orange-400 uppercase mb-3">DevOps & Tooling</div>
+        <ul class="space-y-2 text-sm text-zinc-300 font-mono">
+          <li>Docker Containerization</li>
+          <li>Render Cloud Deploy</li>
+          <li>Git & GitHub</li>
+          <li>Linux / Bash</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Footer -->
+  <footer id="contact" class="py-24 px-6 max-w-6xl mx-auto border-t border-white/10">
+    <div class="rounded-2xl bg-[#111111] border border-white/10 p-8 sm:p-14 text-center space-y-6">
+      <span class="font-mono text-xs tracking-[0.2em] uppercase text-orange-400">05 / INITIATE CONTACT</span>
+      <h2 class="font-serif text-4xl sm:text-6xl text-white">
+        Let's build reliable AI systems.
+      </h2>
+      <p class="text-zinc-400 max-w-lg mx-auto text-sm sm:text-base font-light">
+        Actively interviewing for Generative AI Engineer, LLM Developer, and Python Backend Engineer roles in Delhi-NCR & Remote.
+      </p>
+      <div class="pt-4 flex flex-wrap justify-center gap-4 font-mono text-xs">
+        <a href="mailto:your.email@example.com" class="px-6 py-3 rounded-lg bg-orange-500 text-black font-medium uppercase tracking-wider hover:bg-orange-400 transition">
+          Email Me ↗
+        </a>
+        <a href="https://github.com/SambhavYatendraBhardwaj/SambhavYatendraBhardwaj" target="_blank" rel="noopener" class="px-6 py-3 rounded-lg bg-black border border-white/15 text-white uppercase tracking-wider hover:border-white/40 transition">
+          GitHub ↗
+        </a>
+        <a href="https://www.linkedin.com/in/sambhav-yatendra-bhardwaj-021403303/" target="_blank" rel="noopener" class="px-6 py-3 rounded-lg bg-black border border-white/15 text-white uppercase tracking-wider hover:border-white/40 transition">
+          LinkedIn ↗
+        </a>
+      </div>
+    </div>
+
+    <div class="mt-12 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-zinc-600">
+      <span>© 2026 SAMBHAV YATENDRA BHARDWAJ</span>
+      <span>BUILT FOR PYTHON & GENAI ENGINEERING</span>
+    </div>
+  </footer>
+
+  <!-- Interactive Project Data & Script -->
+  <script>
+    const projects = [
+      {
+        index: "01 / 04",
+        badge: "CONTAINERIZED · LIVE ON RENDER",
+        title: "Vendor Sales Text-to-SQL Agent",
+        subtitle: "Autonomous multi-tool analytical SQL agent over a 7-table, 15.6M+ row relational warehouse with deterministic safety guardrails.",
+        tags: ["LangGraph", "Python", "Pydantic", "SQLite", "Docker", "Gemini API"],
+        liveUrl: "https://vendor-sql-agent-1.onrender.com",
+        githubUrl: "https://github.com/SambhavYatendraBhardwaj/vendor-sql-agent",
+        metrics: [
+          { label: "DATABASE SCALE", value: "15.6M+ Rows / 7 Tables" },
+          { label: "AGENT TOOLS", value: "4 Custom Tools" },
+          { label: "SAFETY GUARDRAIL", value: "Read-Only SQL + 8-Step Cap" },
+          { label: "DEPLOYMENT", value: "Dockerized on Render" }
+        ],
+        details: [
+          "Equipped with 4 specialized tools (get_schema, describe_table, run_sql, calculate) to inspect schemas dynamically before generating analytical queries.",
+          "Enforces strict read-only SQL validation and an 8-step LangGraph routing cap to prevent runaway token loops or schema hallucination.",
+          "Containerized with Docker and deployed live on Render for end-to-end natural language business intelligence."
+        ]
+      },
+      {
+        index: "02 / 04",
+        badge: "HYBRID SEARCH · CROSS-ENCODER RERANKING",
+        title: "Enterprise Hybrid RAG Engine",
+        subtitle: "Conversational QA engine combining dense semantic embeddings, lexical BM25 retrieval, and cross-encoder reranking.",
+        tags: ["FastAPI", "ChromaDB", "BM25", "Cross-Encoder", "Streamlit", "Gemini"],
+        liveUrl: "",
+        githubUrl: "https://github.com/SambhavYatendraBhardwaj/conversational-hybrid-rag",
+        metrics: [
+          { label: "TOKEN EFFICIENCY", value: "-47.8% Prompt Tokens" },
+          { label: "LEXICAL SPEED", value: "0.3ms / Term BM25" },
+          { label: "E2E LATENCY", value: "7.7s Full Pipeline" },
+          { label: "RERANKER MODEL", value: "ms-marco-MiniLM-L-6-v2" }
+        ],
+        details: [
+          "Fuses dense vector retrieval in ChromaDB with sparse BM25 lexical matching to capture both semantic intent and exact domain terminology.",
+          "Applies ms-marco-MiniLM-L-6-v2 cross-encoder reranking and memory-aware query reformulation, cutting downstream prompt tokens by 47.8%.",
+          "Served via a decoupled FastAPI backend and interactive Streamlit interface."
+        ]
+      },
+      {
+        index: "03 / 04",
+        badge: "STRUCTURED EXTRACTION · 100% SCHEMA COMPLIANCE",
+        title: "Contract Risk Audit & Extraction Pipeline",
+        subtitle: "Automated legal clause auditing pipeline predicting severity tiers across liability limits, termination lock-ins, and default penalties.",
+        tags: ["Python", "LangChain", "Pydantic v2", "ChromaDB", "Gemini API"],
+        liveUrl: "",
+        githubUrl: "https://github.com/SambhavYatendraBhardwaj/ai-document-risk-analyzer",
+        metrics: [
+          { label: "SCHEMA RELIABILITY", value: "100% Pydantic Compliance" },
+          { label: "THROUGHPUT", value: "~20s / Document" },
+          { label: "RISK TAXONOMY", value: "Low / Medium / High" },
+          { label: "AUDIT SCOPE", value: "Liability, Lock-in, Penalties" }
+        ],
+        details: [
+          "Uses strict Pydantic v2 structured output models (DocumentRiskReport) to guarantee deterministic JSON extraction with zero schema drift.",
+          "Retrieves high-risk clauses via ChromaDB vector indexing and classifies severity across liability caps, termination lock-ins, and default penalties.",
+          "Benchmarked at 100% schema compliance with ~20s end-to-end processing per contract."
+        ]
+      },
+      {
+        index: "04 / 04",
+        badge: "GRAPH DATABASE · SECURITY ANALYTICS",
+        title: "CyberPath — Network Attack Path Analyzer",
+        subtitle: "Graph-based infrastructure vulnerability and lateral movement risk analyzer built using CognoDB.",
+        tags: ["Python", "CognoDB", "GraphDB", "Traversal Algorithms"],
+        liveUrl: "",
+        githubUrl: "https://github.com/SambhavYatendraBhardwaj/CyberPath",
+        metrics: [
+          { label: "DATA MODEL", value: "Directed Attack Graph" },
+          { label: "ENGINE", value: "CognoDB Graph Database" },
+          { label: "CORE LOGIC", value: "Multi-Hop Path Traversal" },
+          { label: "DELIVERABLE", value: "48-Hr Engineering Sprint" }
+        ],
+        details: [
+          "Models enterprise network nodes, permissions, and exposed services inside CognoDB to uncover multi-hop privilege escalation paths.",
+          "Computes composite risk scores across candidate attack chains to prioritize critical infrastructure remediation."
+        ]
+      }
+    ];
+
+    function selectProject(idx) {
+      const p = projects[idx];
+
+      // Update tabs
+      projects.forEach((_, i) => {
+        const tab = document.getElementById(`tab-${i}`);
+        if (i === idx) {
+          tab.classList.add('tab-active');
+          tab.querySelector('div:first-child').classList.replace('text-zinc-500', 'text-orange-400');
+        } else {
+          tab.classList.remove('tab-active');
+          tab.querySelector('div:first-child').classList.replace('text-orange-400', 'text-zinc-500');
+        }
+      });
+
+      const liveBtn = p.liveUrl
+        ? `<a href="${p.liveUrl}" target="_blank" rel="noopener" class="px-4 py-2 rounded-lg bg-orange-500 text-black font-mono text-xs font-medium uppercase tracking-wider hover:bg-orange-400 transition">Live Demo ↗</a>`
+        : '';
+
+      const display = document.getElementById('project-display');
+      display.innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-6 mb-8">
+          <div class="flex items-center gap-3 font-mono text-xs">
+            <span class="text-orange-400">${p.index}</span>
+            <span class="text-zinc-600">|</span>
+            <span class="text-zinc-400 tracking-wider">${p.badge}</span>
+          </div>
+          <div class="flex items-center gap-3">
+            ${liveBtn}
+            <a href="${p.githubUrl}" target="_blank" rel="noopener" class="px-4 py-2 rounded-lg bg-black border border-white/15 text-zinc-200 font-mono text-xs uppercase tracking-wider hover:border-white/40 transition">GitHub Repo ↗</a>
+          </div>
+        </div>
+
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-7 space-y-5">
+            <h3 class="font-serif text-3xl sm:text-5xl text-white">${p.title}</h3>
+            <p class="text-zinc-300 text-base leading-relaxed font-light">${p.subtitle}</p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              ${p.tags.map(t => `<span class="px-2.5 py-1 rounded bg-white/5 border border-white/10 font-mono text-xs text-zinc-300">${t}</span>`).join('')}
+            </div>
+            <ul class="space-y-3 pt-4 border-t border-white/10 text-sm text-zinc-400 leading-relaxed">
+              ${p.details.map(d => `<li class="flex gap-3"><span class="text-orange-500 font-mono">→</span><span>${d}</span></li>`).join('')}
+            </ul>
+          </div>
+
+          <div class="lg:col-span-5 grid grid-cols-2 gap-3">
+            ${p.metrics.map(m => `
+              <div class="p-4 rounded-xl bg-black/70 border border-white/10">
+                <div class="font-mono text-[10px] tracking-widest uppercase text-zinc-500 mb-1.5">${m.label}</div>
+                <div class="font-mono text-sm font-medium text-white">${m.value}</div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    // Initialize first project
+    selectProject(0);
+  </script>
+</body>
+</html>
